@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/react_dep_gh/static/css/main.a86bda18.css",
+    "main.js": "/react_dep_gh/static/js/main.7c1d6790.js",
+    "index.html": "/react_dep_gh/index.html",
+    "main.a86bda18.css.map": "/react_dep_gh/static/css/main.a86bda18.css.map",
+    "main.7c1d6790.js.map": "/react_dep_gh/static/js/main.7c1d6790.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a86bda18.css",
+    "static/js/main.7c1d6790.js"
+  ]
+}
