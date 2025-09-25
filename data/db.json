@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "id": "1",
+      "checked": false,
+      "item": "Almonds unsalted,in the blue bag"
+    },
+    {
+      "id": "21",
+      "checked": false,
+      "item": "Jam"
+    }
+  ]
+}
